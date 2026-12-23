@@ -1,0 +1,427 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Prefectures//Japan Sakura & Shincha 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Japan Sakura & Shincha 2027
+BEGIN:VEVENT
+UID:sakura-2027-early-shizuoka@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Shizuoka Kawazu-zakura (Izu Peninsula) original tree opening foreca
+ st
+DESCRIPTION:JMC projects the original Kawazu tree opening January 27 and fu
+ ll bloom in town in mid to late February. February 28 is our planning cuto
+ ff. Japan Meteorological Corporation https://n-kishou.com/corp/news-conten
+ ts/sakura/ • Planning window: Jan 27 – Feb 28\, 2027. Planner: https:/
+ /www.prefecturestea.com/japan-sakura-tea-travel-2027
+URL:https://www.prefecturestea.com/japan-tea-travel/shizuoka-mt-fuji-tea-fa
+ rms
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shizuoka Kawazu-zakura (Izu Peninsula) original tree opening fo
+ recast
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shincha-2027-sakura-kagoshima@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Tanegashima\, Chiran & Kirishima First-Flush Shincha planning remin
+ der (typical)
+DESCRIPTION:Tanegashima\, Chiran & Kirishima (Kagoshima): typical 2027 ichi
+ bancha window Mar 25 – May 10. Mar 25 – May 10 (earliest lots on the i
+ slands). Guide: https://www.prefecturestea.com/japanese-tea/kagoshima-tea
+URL:https://www.prefecturestea.com/japanese-tea/kagoshima-tea
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tanegashima\, Chiran & Kirishima First-Flush Shincha planning r
+ eminder (typical)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sakura-2027-full-tokyo@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Tokyo Sakura Full Bloom (Japan Meteorological Corporation forecast)
+DESCRIPTION:Tokyo (Tokyo & Sayama (Saitama)): opening Mar 19\, full bloom M
+ ar 27 (Japan Meteorological Corporation forecast • https://n-kishou.com/
+ corp/news-contents/sakura/?lang=en). Spots: Shinjuku Gyoen. Tea pairing: T
+ ry Sayama sencha after Shinjuku Gyoen. Travel guide: https://www.prefectur
+ estea.com/japan-tea-travel/tokyo-japanese-tea-bars
+URL:https://www.prefecturestea.com/japan-tea-travel/tokyo-japanese-tea-bars
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tokyo Sakura Full Bloom (Japan Meteorological Corporation forec
+ ast)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sakura-2027-full-nagoya@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Nagoya Sakura Full Bloom (Japan Meteorological Corporation forecast
+ )
+DESCRIPTION:Nagoya (Nishio\, Aichi): opening Mar 20\, full bloom Mar 30 (Ja
+ pan Meteorological Corporation forecast • https://n-kishou.com/corp/news
+ -contents/sakura/?lang=en). Spots: Yamazaki River. Tea pairing: Pair Nishi
+ o matcha with spring wagashi. Travel guide: https://www.prefecturestea.com
+ /japan-tea-travel/nishio-aichi-matcha
+URL:https://www.prefecturestea.com/japan-tea-travel/nishio-aichi-matcha
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nagoya Sakura Full Bloom (Japan Meteorological Corporation fore
+ cast)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sakura-2027-full-fukuoka@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Fukuoka Sakura Full Bloom (Japan Meteorological Corporation forecas
+ t)
+DESCRIPTION:Fukuoka (Yame\, Fukuoka): opening Mar 22\, full bloom Mar 31 (J
+ apan Meteorological Corporation forecast • https://n-kishou.com/corp/new
+ s-contents/sakura/?lang=en). Spots: Nishi Park. Tea pairing: Compare Yame 
+ gyokuro and sencha. Travel guide: https://www.prefecturestea.com/japan-tea
+ -travel/yame-fukuoka-gyokuro
+URL:https://www.prefecturestea.com/japan-tea-travel/yame-fukuoka-gyokuro
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fukuoka Sakura Full Bloom (Japan Meteorological Corporation for
+ ecast)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sakura-2027-full-hiroshima@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Hiroshima Sakura Full Bloom (Japan Meteorological Corporation forec
+ ast)
+DESCRIPTION:Hiroshima (Miyajima & Setouchi Tea Houses): opening Mar 21\, fu
+ ll bloom Mar 31 (Japan Meteorological Corporation forecast • https://n-k
+ ishou.com/corp/news-contents/sakura/?lang=en). Spots: Miyajima Island. Tea
+  pairing: Pair matcha with momiji-manju on Miyajima. Travel guide: https:/
+ /www.prefecturestea.com/japan-tea-travel/hiroshima-miyajima-tea-houses
+URL:https://www.prefecturestea.com/japan-tea-travel/hiroshima-miyajima-tea-
+ houses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hiroshima Sakura Full Bloom (Japan Meteorological Corporation f
+ orecast)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sakura-2027-full-osaka@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Osaka Sakura Full Bloom (Japan Meteorological Corporation forecast)
+DESCRIPTION:Osaka (Osaka Tea Houses): opening Mar 24\, full bloom Mar 31 (J
+ apan Meteorological Corporation forecast • https://n-kishou.com/corp/new
+ s-contents/sakura/?lang=en). Spots: Osaka Castle Park. Tea pairing: Try ho
+ jicha after Osaka Castle Park. Travel guide: https://www.prefecturestea.co
+ m/japan-tea-travel/osaka-tea-houses
+URL:https://www.prefecturestea.com/japan-tea-travel/osaka-tea-houses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Osaka Sakura Full Bloom (Japan Meteorological Corporation forec
+ ast)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sakura-2027-full-kyoto@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Kyoto Sakura Full Bloom (Japan Meteorological Corporation forecast)
+DESCRIPTION:Kyoto (Uji & Wazuka\, Kyoto): opening Mar 24\, full bloom Apr 1
+  (Japan Meteorological Corporation forecast • https://n-kishou.com/corp/
+ news-contents/sakura/?lang=en). Spots: Philosopher’s Path. Tea pairing: 
+ Plan a separate tea stop in Uji. Travel guide: https://www.prefecturestea.
+ com/japan-tea-travel/uji-kyoto-day-trip
+URL:https://www.prefecturestea.com/japan-tea-travel/uji-kyoto-day-trip
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kyoto Sakura Full Bloom (Japan Meteorological Corporation forec
+ ast)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sakura-2027-full-kanazawa@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Kanazawa Sakura Full Bloom (Japan Meteorological Corporation foreca
+ st)
+DESCRIPTION:Kanazawa (Kaga Bocha\, Ishikawa): opening Mar 28\, full bloom A
+ pr 2 (Japan Meteorological Corporation forecast • https://n-kishou.com/c
+ orp/news-contents/sakura/?lang=en). Spots: Kenroku-en Garden. Tea pairing:
+  Pair Kaga bōcha with a garden visit. Travel guide: https://www.prefectur
+ estea.com/japan-tea-travel/kanazawa-kaga-bocha
+URL:https://www.prefecturestea.com/japan-tea-travel/kanazawa-kaga-bocha
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kanazawa Sakura Full Bloom (Japan Meteorological Corporation fo
+ recast)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sakura-2027-full-shizuoka@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Shizuoka Sakura: average date of full bloom (not a forecast)
+DESCRIPTION:Shizuoka (Makinohara\, Kawane & Fuji Foothills): opening Mar 24
+ \, full bloom Apr 2 (JMA 1991–2020 average (not a forecast) • https://
+ www.data.jma.go.jp/sakura/data/sakura003_07.html | https://www.data.jma.go
+ .jp/sakura/data/sakura004_07.html). Spots: Kawazu (Izu\, early variety). T
+ ea pairing: Pair an Izu walk with Shizuoka sencha. Travel guide: https://w
+ ww.prefecturestea.com/japan-tea-travel/shizuoka-mt-fuji-tea-farms
+URL:https://www.prefecturestea.com/japan-tea-travel/shizuoka-mt-fuji-tea-fa
+ rms
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shizuoka Sakura: average date of full bloom (not a forecast)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sakura-2027-full-nara@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Nara Sakura: average date of full bloom (not a forecast)
+DESCRIPTION:Nara (Yamato Highlands\, Nara): opening Mar 28\, full bloom Apr
+  4 (JMA 1991–2020 average (not a forecast) • https://www.data.jma.go.j
+ p/sakura/data/sakura003_07.html | https://www.data.jma.go.jp/sakura/data/s
+ akura004_07.html). Spots: Mt. Yoshino (outside Nara city). Tea pairing: Tr
+ y Yamato tea after your walk. Travel guide: https://www.prefecturestea.com
+ /japan-tea-travel/nara-yamatocha
+URL:https://www.prefecturestea.com/japan-tea-travel/nara-yamatocha
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nara Sakura: average date of full bloom (not a forecast)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sakura-2027-full-sendai@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Sendai Sakura Full Bloom (Japan Meteorological Corporation forecast
+ )
+DESCRIPTION:Sendai (Sendai Tea Houses & Zunda): opening Mar 31\, full bloom
+  Apr 5 (Japan Meteorological Corporation forecast • https://n-kishou.com
+ /corp/news-contents/sakura/?lang=en). Spots: Zuihoden Mausoleum. Tea pairi
+ ng: Try sencha alongside zunda mochi. Travel guide: https://www.prefecture
+ stea.com/japan-tea-travel/sendai-miyagi-tea-and-zunda
+URL:https://www.prefecturestea.com/japan-tea-travel/sendai-miyagi-tea-and-z
+ unda
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sendai Sakura Full Bloom (Japan Meteorological Corporation fore
+ cast)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sakura-2027-full-kagoshima@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Kagoshima Sakura Full Bloom (Japan Meteorological Corporation forec
+ ast)
+DESCRIPTION:Kagoshima (Tanegashima\, Chiran & Kirishima): opening Mar 26\, 
+ full bloom Apr 7 (Japan Meteorological Corporation forecast • https://n-
+ kishou.com/corp/news-contents/sakura/?lang=en). Spots: Tadamoto Park (Isa)
+ . Tea pairing: Ask about early shincha from the islands. Travel guide: htt
+ ps://www.prefecturestea.com/japan-tea-travel/kagoshima-chiran-tea
+URL:https://www.prefecturestea.com/japan-tea-travel/kagoshima-chiran-tea
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kagoshima Sakura Full Bloom (Japan Meteorological Corporation f
+ orecast)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shincha-2027-sakura-fukuoka@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Yame\, Fukuoka First-Flush Shincha planning reminder (typical)
+DESCRIPTION:Yame\, Fukuoka (Fukuoka): typical 2027 ichibancha window Apr 15
+  – May 15. Apr 15 – May 15 (gyokuro shading Apr 10 – May 15). Guide:
+  https://www.prefecturestea.com/japanese-tea/yame-tea-fukuoka
+URL:https://www.prefecturestea.com/japanese-tea/yame-tea-fukuoka
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yame\, Fukuoka First-Flush Shincha planning reminder (typical)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shincha-2027-sakura-shizuoka@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Makinohara\, Kawane & Fuji Foothills First-Flush Shincha planning r
+ eminder (typical)
+DESCRIPTION:Makinohara\, Kawane & Fuji Foothills (Shizuoka): typical 2027 i
+ chibancha window Apr 20 – May 25. Apr 20 – May 25. Guide: https://www.
+ prefecturestea.com/japanese-tea/shizuoka-tea
+URL:https://www.prefecturestea.com/japanese-tea/shizuoka-tea
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Makinohara\, Kawane & Fuji Foothills First-Flush Shincha planni
+ ng reminder (typical)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sakura-2027-full-sapporo@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:Sapporo Sakura Full Bloom (Japan Meteorological Corporation forecas
+ t)
+DESCRIPTION:Sapporo (Sapporo Japanese Tea Cafés): opening Apr 20\, full bl
+ oom Apr 23 (Japan Meteorological Corporation forecast • https://n-kishou
+ .com/corp/news-contents/sakura/?lang=en). Spots: Maruyama Park. Tea pairin
+ g: Try roasted hojicha near Maruyama. Travel guide: https://www.prefecture
+ stea.com/japan-tea-travel/sapporo-hokkaido-tea-cafes
+URL:https://www.prefecturestea.com/japan-tea-travel/sapporo-hokkaido-tea-ca
+ fes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sapporo Sakura Full Bloom (Japan Meteorological Corporation for
+ ecast)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shincha-2027-sakura-kyoto@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Uji & Wazuka\, Kyoto First-Flush Shincha planning reminder (typical
+ )
+DESCRIPTION:Uji & Wazuka\, Kyoto (Kyoto): typical 2027 ichibancha window Ap
+ r 28 – May 25. Apr 28 – May 25 (shading Apr 10 – May 20). Guide: htt
+ ps://www.prefecturestea.com/japanese-tea/uji-tea-kyoto
+URL:https://www.prefecturestea.com/japanese-tea/uji-tea-kyoto
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Uji & Wazuka\, Kyoto First-Flush Shincha planning reminder (typ
+ ical)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shincha-2027-sakura-nagoya@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Nishio\, Aichi First-Flush Shincha planning reminder (typical)
+DESCRIPTION:Nishio\, Aichi (Nagoya): typical 2027 ichibancha window May 1 
+ – May 31. May (Nishio\, shading Apr 10 – May 25). Guide: https://www.p
+ refecturestea.com/japanese-tea/nishio-tea-aichi
+URL:https://www.prefecturestea.com/japanese-tea/nishio-tea-aichi
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nishio\, Aichi First-Flush Shincha planning reminder (typical)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shincha-2027-sakura-tokyo@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Tokyo & Sayama (Saitama) First-Flush Shincha planning reminder (typ
+ ical)
+DESCRIPTION:Tokyo & Sayama (Saitama) (Tokyo): typical 2027 ichibancha windo
+ w May 1 – May 31. May (Sayama). Guide: https://www.prefecturestea.com/ja
+ panese-tea/sayama-tea-saitama
+URL:https://www.prefecturestea.com/japanese-tea/sayama-tea-saitama
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tokyo & Sayama (Saitama) First-Flush Shincha planning reminder 
+ (typical)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hachijuhachiya-2027-sakura@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Hachijuhachiya (88th Night): Traditional Shincha Milestone 2027
+DESCRIPTION:The 88th day counting from risshun as day one (Feb 4\, 2027) fa
+ lls on Sunday\, May 2\, 2027 — Japan's traditional celebration of first-
+ flush shincha tea. Planner: https://www.prefecturestea.com/japan-sakura-te
+ a-travel-2027
+URL:https://www.prefecturestea.com/japan-sakura-tea-travel-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hachijuhachiya (88th Night): Traditional Shincha Milestone 2027
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shincha-2027-sakura-nara@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Yamato Highlands\, Nara First-Flush Shincha planning reminder (typi
+ cal)
+DESCRIPTION:Yamato Highlands\, Nara (Nara): typical 2027 ichibancha window 
+ May 10 – May 31. May 10 – May 31. Guide: https://www.prefecturestea.co
+ m/japanese-tea/yamato-tea-nara
+URL:https://www.prefecturestea.com/japanese-tea/yamato-tea-nara
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yamato Highlands\, Nara First-Flush Shincha planning reminder (
+ typical)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

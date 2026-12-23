@@ -1,0 +1,33 @@
+{
+  "name": "japan-2027-holidays-and-sakura-open-data",
+  "title": "Japan 2027 (Reiwa 9) Holidays, Era Years, 24 Sekki & Sakura Forecast Open Data",
+  "description": "Verified 2027 Japan (Reiwa 9) printable calendars (A4 & US Letter PDF/PNG/SVG), RFC 5545 .ics holiday & sakura calendars, 172-row Japanese era year table, and 12-region 2027 JMC cherry blossom forecast & Shincha tea harvest dataset.",
+  "version": "1.0.0",
+  "homepage": "https://www.prefecturestea.com/printable-2027-japan-calendar",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "japanese-era-years",
+      "path": "data/japanese-era-years.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "japan-2027-holidays-and-sekki",
+      "path": "data/japan-2027-holidays-and-sekki.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "japan-sakura-tea-2027",
+      "path": "data/japan-sakura-tea-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    }
+  ]
+}

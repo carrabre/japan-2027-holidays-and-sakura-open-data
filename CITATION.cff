@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these verified 2027 Japan holidays, Reiwa era, or cherry blossom datasets, please cite Prefectures Tea."
+type: dataset
+title: "Japan 2027 (Reiwa 9) National Holidays, Era Years (1868–2035), 24 Sekki & Sakura Forecast Open Data"
+authors:
+  - name: "Prefectures Tea"
+    website: "https://www.prefecturestea.com"
+date-released: "2026-12-23"
+version: "1.0.0"
+license: CC0-1.0
+url: "https://www.prefecturestea.com/printable-2027-japan-calendar"
+repository-code: "https://github.com/carrabre/japan-2027-holidays-and-sakura-open-data"
+keywords:
+  - japan
+  - reiwa-9
+  - japan-holidays-2027
+  - sakura-2027
+  - cherry-blossom
+  - japanese-calendar
+  - ics
+  - csv
+  - open-data
+  - cc0

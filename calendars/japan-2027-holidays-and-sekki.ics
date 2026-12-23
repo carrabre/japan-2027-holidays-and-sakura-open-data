@@ -1,0 +1,599 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Prefectures Tea//2027 Japan Holidays & 24 Sekki Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Japan 2027 Holidays and 24 Sekki & Tea Seasons
+X-WR-CALDESC:Official 2027 Reiwa 9 Japan public holidays (Cabinet Office) a
+ nd 24 sekki solar terms (NAOJ) plus Japanese tea harvest windows.
+BEGIN:VEVENT
+UID:jp-2027-01-2027-01-01-ganjitsu@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:JP Holiday: New Year's Day (元日)
+DESCRIPTION:元日 (がんじつ\, Ganjitsu) — First day of Reiwa 9. Free
+  CC0 2027 Japan Calendar: https://www.prefecturestea.com/printable-2027-ja
+ pan-calendar
+CATEGORIES:National Holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-02-2027-01-05-sh-kan@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:24 Sekki: Shōkan (Minor Cold) (小寒)
+DESCRIPTION:小寒 (しょうかん\, Shōkan) — 23:10 JST · Try warm fu
+ kamushi sencha. Free CC0 2027 Japan Calendar: https://www.prefecturestea.c
+ om/printable-2027-japan-calendar
+CATEGORIES:24 Sekki (Winter)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-03-2027-01-11-seijin-no-hi@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:JP Holiday: Coming of Age Day (成人の日)
+DESCRIPTION:成人の日 (せいじんのひ\, Seijin no Hi) — Second Mon
+ day of January (3-day weekend). Free CC0 2027 Japan Calendar: https://www.
+ prefecturestea.com/printable-2027-japan-calendar
+CATEGORIES:National Holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-04-2027-01-20-daikan@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:24 Sekki: Daikan (Major Cold) (大寒)
+DESCRIPTION:大寒 (だいかん\, Daikan) — 16:30 JST · Brew a pot of h
+ ojicha. Free CC0 2027 Japan Calendar: https://www.prefecturestea.com/print
+ able-2027-japan-calendar
+CATEGORIES:24 Sekki (Winter)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-05-2027-02-04-risshun@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:24 Sekki: Risshun (Beginning of Spring) (立春)
+DESCRIPTION:立春 (りっしゅん\, Risshun) — 10:46 JST · Day 1 in th
+ e count to May 2. Free CC0 2027 Japan Calendar: https://www.prefecturestea
+ .com/printable-2027-japan-calendar
+CATEGORIES:24 Sekki (Spring)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-06-2027-02-11-kenkoku-kinen-no-hi@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:JP Holiday: National Foundation Day (建国記念の日)
+DESCRIPTION:建国記念の日 (けんこくきねんのひ\, Kenkoku Kinen
+  no Hi) — Fixed date national holiday. Free CC0 2027 Japan Calendar: htt
+ ps://www.prefecturestea.com/printable-2027-japan-calendar
+CATEGORIES:National Holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-07-2027-02-19-usui@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:24 Sekki: Usui (Rain Water) (雨水)
+DESCRIPTION:雨水 (うすい\, Usui) — 06:33 JST · Try warm sencha on a
+  wet day. Free CC0 2027 Japan Calendar: https://www.prefecturestea.com/pri
+ ntable-2027-japan-calendar
+CATEGORIES:24 Sekki (Spring)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-08-2027-02-23-tenn-tanj-bi@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:JP Holiday: Emperor's Birthday (天皇誕生日)
+DESCRIPTION:天皇誕生日 (てんのうたんじょうび\, Tennō Tanjō
+ bi) — Birthday of Emperor Naruhito. Free CC0 2027 Japan Calendar: https:
+ //www.prefecturestea.com/printable-2027-japan-calendar
+CATEGORIES:National Holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-09-2027-03-06-keichitsu@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:24 Sekki: Keichitsu (Awakening of Insects) (啓蟄)
+DESCRIPTION:啓蟄 (けいちつ\, Keichitsu) — 04:40 JST · Check early 
+ tea reports from Kagoshima. Free CC0 2027 Japan Calendar: https://www.pref
+ ecturestea.com/printable-2027-japan-calendar
+CATEGORIES:24 Sekki (Spring)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-10-2027-03-21-shunbun@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:24 Sekki: Shunbun (Vernal Equinox) (春分)
+DESCRIPTION:春分 (しゅんぶん\, Shunbun) — 05:25 JST · Look for Ka
+ goshima shincha toward month’s end. Free CC0 2027 Japan Calendar: https:
+ //www.prefecturestea.com/printable-2027-japan-calendar
+CATEGORIES:24 Sekki (Spring)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-11-2027-03-21-shunbun-no-hi@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:JP Holiday: Vernal Equinox Day (春分の日)
+DESCRIPTION:春分の日 (しゅんぶんのひ\, Shunbun no Hi) — Spring
+  equinox (05:25 JST\, NAOJ)\; triggers Monday substitute holiday. Free CC0
+  2027 Japan Calendar: https://www.prefecturestea.com/printable-2027-japan-
+ calendar
+CATEGORIES:National Holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-12-2027-03-22-furikae-ky-jitsu@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:JP Holiday: Vernal Equinox Day (Observed) (振替休日)
+DESCRIPTION:振替休日 (ふりかえきゅうじつ\, Furikae Kyūjitsu) 
+ — Statutory substitute holiday (Act on National Holidays Art. 3 Para. 2)
+ . Free CC0 2027 Japan Calendar: https://www.prefecturestea.com/printable-2
+ 027-japan-calendar
+CATEGORIES:Substitute Holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-13-2027-03-25-hashiri-shincha@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:JP Tea: Planning reminder • Hashiri Shincha (Kagoshima & Tanegash
+ ima) (走り新茶)
+DESCRIPTION:走り新茶 (はしりしんちゃ\, Hashiri Shincha) — Late
+  Mar – Mid Apr · Japan's earliest first-flush picking in southern Kyush
+ u & subtropical islands.. Free CC0 2027 Japan Calendar: https://www.prefec
+ turestea.com/printable-2027-japan-calendar
+CATEGORIES:Typical tea window
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-14-2027-04-05-seimei@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:24 Sekki: Seimei (Pure Brightness) (清明)
+DESCRIPTION:清明 (せいめい\, Seimei) — 09:17 JST · Ask about visit
+ s to shaded tea gardens. Free CC0 2027 Japan Calendar: https://www.prefect
+ urestea.com/printable-2027-japan-calendar
+CATEGORIES:24 Sekki (Spring)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-15-2027-04-10-hifuku-saibai@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:JP Tea: Planning reminder • Typical tencha and gyokuro shading (
+ 被覆栽培)
+DESCRIPTION:被覆栽培 (ひふくさいばい\, Hifuku Saibai) — Mid Ap
+ r – May · Covering varies by farm. Traditional Yame hon-gyokuro gets at
+  least 16 days of shade.. Free CC0 2027 Japan Calendar: https://www.prefec
+ turestea.com/printable-2027-japan-calendar
+CATEGORIES:Typical tea window
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-16-2027-04-20-kokuu@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:24 Sekki: Kokuu (Grain Rain) (穀雨)
+DESCRIPTION:穀雨 (こくう\, Kokuu) — 16:18 JST · Look for Yame shinc
+ ha. Free CC0 2027 Japan Calendar: https://www.prefecturestea.com/printable
+ -2027-japan-calendar
+CATEGORIES:24 Sekki (Spring)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-17-2027-04-20-ichibancha@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:JP Tea: Planning reminder • Typical first flush (Shizuoka and Fuk
+ uoka) (一番茶)
+DESCRIPTION:一番茶 (いちばんちゃ\, Ichibancha) — Apr 20 – May 
+ 15 · Picking depends on weather and cultivar.. Free CC0 2027 Japan Calend
+ ar: https://www.prefecturestea.com/printable-2027-japan-calendar
+CATEGORIES:Typical tea window
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-18-2027-04-29-sh-wa-no-hi@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:JP Holiday: Shōwa Day (昭和の日)
+DESCRIPTION:昭和の日 (しょうわのひ\, Shōwa no Hi) — Golden Wee
+ k begins. April 30 is a working day.. Free CC0 2027 Japan Calendar: https:
+ //www.prefecturestea.com/printable-2027-japan-calendar
+CATEGORIES:National Holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-19-2027-05-02-hachij-hachiya@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:JP Tea: Hachijūhachiya (88th night counting Risshun as day 1) (八
+ 十八夜)
+DESCRIPTION:八十八夜 (はちじゅうはちや\, Hachijūhachiya) — S
+ un\, May 2\, 2027 · Seasonal marker\, not a public holiday.. Free CC0 202
+ 7 Japan Calendar: https://www.prefecturestea.com/printable-2027-japan-cale
+ ndar
+CATEGORIES:Seasonal marker
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-20-2027-05-03-kenp-kinenbi@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:JP Holiday: Constitution Memorial Day (憲法記念日)
+DESCRIPTION:憲法記念日 (けんぽうきねんび\, Kenpō Kinenbi) —
+  Golden Week (follows Sunday May 2 Hachijūhachiya). Free CC0 2027 Japan C
+ alendar: https://www.prefecturestea.com/printable-2027-japan-calendar
+CATEGORIES:National Holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-21-2027-05-04-midori-no-hi@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:JP Holiday: Greenery Day (みどりの日)
+DESCRIPTION:みどりの日 (みどりのひ\, Midori no Hi) — Golden Wee
+ k celebration of nature and fresh spring greenery. Free CC0 2027 Japan Cal
+ endar: https://www.prefecturestea.com/printable-2027-japan-calendar
+CATEGORIES:National Holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-22-2027-05-05-kodomo-no-hi@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:JP Holiday: Children's Day (こどもの日)
+DESCRIPTION:こどもの日 (こどものひ\, Kodomo no Hi) — Final day 
+ of Golden Week\; kashiwa-mochi paired with sencha. Free CC0 2027 Japan Cal
+ endar: https://www.prefecturestea.com/printable-2027-japan-calendar
+CATEGORIES:National Holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-23-2027-05-06-rikka@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:24 Sekki: Rikka (Beginning of Summer) (立夏)
+DESCRIPTION:立夏 (りっか\, Rikka) — 02:25 JST · Try first-flush tea
+  after May 2. Free CC0 2027 Japan Calendar: https://www.prefecturestea.com
+ /printable-2027-japan-calendar
+CATEGORIES:24 Sekki (Summer)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-24-2027-05-10-ichibancha@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:JP Tea: Planning reminder • Uji\, Nara and Sayama first flush (
+ 一番茶)
+DESCRIPTION:一番茶 (いちばんちゃ\, Ichibancha) — May · Ask grow
+ ers for local picking dates.. Free CC0 2027 Japan Calendar: https://www.pr
+ efecturestea.com/printable-2027-japan-calendar
+CATEGORIES:Typical tea window
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-25-2027-05-21-sh-man@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:24 Sekki: Shōman (Lesser Fullness) (小満)
+DESCRIPTION:小満 (しょうまん\, Shōman) — 15:18 JST · Try Sayama 
+ tea during its May harvest. Free CC0 2027 Japan Calendar: https://www.pref
+ ecturestea.com/printable-2027-japan-calendar
+CATEGORIES:24 Sekki (Summer)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-26-2027-06-06-b-shu@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:24 Sekki: Bōshu (Grain in Ear) (芒種)
+DESCRIPTION:芒種 (ぼうしゅ\, Bōshu) — 06:26 JST · Watch for Yame
+ ’s second flush. Free CC0 2027 Japan Calendar: https://www.prefectureste
+ a.com/printable-2027-japan-calendar
+CATEGORIES:24 Sekki (Summer)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-27-2027-06-15-nibancha@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:JP Tea: Planning reminder • Nibancha (Second Flush) & Mizudashi C
+ old-Brew Season (二番茶)
+DESCRIPTION:二番茶 (にばんちゃ\, Nibancha) — Jun – Jul · Try i
+ ced second-flush sencha.. Free CC0 2027 Japan Calendar: https://www.prefec
+ turestea.com/printable-2027-japan-calendar
+CATEGORIES:Typical tea window
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-28-2027-06-21-geshi@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:24 Sekki: Geshi (Summer Solstice) (夏至)
+DESCRIPTION:夏至 (げし\, Geshi) — 23:11 JST · Try chilled nibancha. 
+ Free CC0 2027 Japan Calendar: https://www.prefecturestea.com/printable-202
+ 7-japan-calendar
+CATEGORIES:24 Sekki (Summer)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-29-2027-07-07-sh-sho@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:24 Sekki: Shōsho (Minor Heat) (小暑)
+DESCRIPTION:小暑 (しょうしょ\, Shōsho) — 16:37 JST · Try iced se
+ ncha or barley tea. Free CC0 2027 Japan Calendar: https://www.prefecturest
+ ea.com/printable-2027-japan-calendar
+CATEGORIES:24 Sekki (Summer)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-30-2027-07-19-umi-no-hi@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:JP Holiday: Marine Day (海の日)
+DESCRIPTION:海の日 (うみのひ\, Umi no Hi) — Third Monday of July (
+ 3-day summer weekend). Free CC0 2027 Japan Calendar: https://www.prefectur
+ estea.com/printable-2027-japan-calendar
+CATEGORIES:National Holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-31-2027-07-23-taisho@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:24 Sekki: Taisho (Major Heat) (大暑)
+DESCRIPTION:大暑 (たいしょ\, Taisho) — 10:05 JST · Try ice-brewed 
+ gyokuro. Free CC0 2027 Japan Calendar: https://www.prefecturestea.com/prin
+ table-2027-japan-calendar
+CATEGORIES:24 Sekki (Summer)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-32-2027-08-08-rissh@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:24 Sekki: Risshū (Beginning of Autumn) (立秋)
+DESCRIPTION:立秋 (りっしゅう\, Risshū) — 02:27 JST · Compare sum
+ mer and spring teas. Free CC0 2027 Japan Calendar: https://www.prefectures
+ tea.com/printable-2027-japan-calendar
+CATEGORIES:24 Sekki (Autumn)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-33-2027-08-11-yama-no-hi@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:JP Holiday: Mountain Day (山の日)
+DESCRIPTION:山の日 (やまのひ\, Yama no Hi) — Mid-August holiday pr
+ eceding Obon travel week. Free CC0 2027 Japan Calendar: https://www.prefec
+ turestea.com/printable-2027-japan-calendar
+CATEGORIES:National Holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-34-2027-08-23-shosho@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+SUMMARY:24 Sekki: Shosho (End of Heat) (処暑)
+DESCRIPTION:処暑 (しょしょ\, Shosho) — 17:14 JST · Try toasted gen
+ maicha. Free CC0 2027 Japan Calendar: https://www.prefecturestea.com/print
+ able-2027-japan-calendar
+CATEGORIES:24 Sekki (Autumn)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-35-2027-09-08-hakuro@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:24 Sekki: Hakuro (White Dew) (白露)
+DESCRIPTION:白露 (はくろ\, Hakuro) — 05:28 JST · Try rested spring 
+ sencha. Free CC0 2027 Japan Calendar: https://www.prefecturestea.com/print
+ able-2027-japan-calendar
+CATEGORIES:24 Sekki (Autumn)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-36-2027-09-20-keir-no-hi@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:JP Holiday: Respect for the Aged Day (敬老の日)
+DESCRIPTION:敬老の日 (けいろうのひ\, Keirō no Hi) — Third Mond
+ ay of September (3-day weekend). Free CC0 2027 Japan Calendar: https://www
+ .prefecturestea.com/printable-2027-japan-calendar
+CATEGORIES:National Holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-37-2027-09-23-sh-bun@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:24 Sekki: Shūbun (Autumnal Equinox) (秋分)
+DESCRIPTION:秋分 (しゅうぶん\, Shūbun) — 15:02 JST · Compare fre
+ sh and rested teas. Free CC0 2027 Japan Calendar: https://www.prefecturest
+ ea.com/printable-2027-japan-calendar
+CATEGORIES:24 Sekki (Autumn)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-38-2027-09-23-sh-bun-no-hi@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:JP Holiday: Autumnal Equinox Day (秋分の日)
+DESCRIPTION:秋分の日 (しゅうぶんのひ\, Shūbun no Hi) — Autumn
+  equinox (15:02 JST\, NAOJ)\; no Citizens' Holiday bridge in 2027. Free CC
+ 0 2027 Japan Calendar: https://www.prefecturestea.com/printable-2027-japan
+ -calendar
+CATEGORIES:National Holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-39-2027-10-08-kanro@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:24 Sekki: Kanro (Cold Dew) (寒露)
+DESCRIPTION:寒露 (かんろ\, Kanro) — 21:17 JST · Look for autumn ban
+ cha. Free CC0 2027 Japan Calendar: https://www.prefecturestea.com/printabl
+ e-2027-japan-calendar
+CATEGORIES:24 Sekki (Autumn)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-40-2027-10-11-sup-tsu-no-hi@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:JP Holiday: Sports Day (スポーツの日)
+DESCRIPTION:スポーツの日 (すぽーつのひ\, Supōtsu no Hi) — Se
+ cond Monday of October (3-day autumn weekend). Free CC0 2027 Japan Calenda
+ r: https://www.prefecturestea.com/printable-2027-japan-calendar
+CATEGORIES:National Holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-41-2027-10-24-s-k@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:24 Sekki: Sōkō (Frost Descent) (霜降)
+DESCRIPTION:霜降 (そうこう\, Sōkō) — 00:33 JST · Try warm genmai
+ cha. Free CC0 2027 Japan Calendar: https://www.prefecturestea.com/printabl
+ e-2027-japan-calendar
+CATEGORIES:24 Sekki (Autumn)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-42-2027-11-01-sh-t-bancha@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:JP Tea: Planning reminder • Autumn bancha (秋冬番茶)
+DESCRIPTION:秋冬番茶 (しゅうとうばんちゃ\, Shūtō Bancha) —
+  Oct – Nov · Look for autumn tea or try roasted hojicha.. Free CC0 2027
+  Japan Calendar: https://www.prefecturestea.com/printable-2027-japan-calen
+ dar
+CATEGORIES:Typical tea window
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-43-2027-11-03-bunka-no-hi@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:JP Holiday: Culture Day (文化の日)
+DESCRIPTION:文化の日 (ぶんかのひ\, Bunka no Hi) — First of two N
+ ovember holidays. Free CC0 2027 Japan Calendar: https://www.prefecturestea
+ .com/printable-2027-japan-calendar
+CATEGORIES:National Holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-44-2027-11-08-ritt@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:24 Sekki: Rittō (Beginning of Winter) (立冬)
+DESCRIPTION:立冬 (りっとう\, Rittō) — 00:39 JST · Try freshly whi
+ sked matcha. Free CC0 2027 Japan Calendar: https://www.prefecturestea.com/
+ printable-2027-japan-calendar
+CATEGORIES:24 Sekki (Winter)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-45-2027-11-22-sh-setsu@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:24 Sekki: Shōsetsu (Minor Snow) (小雪)
+DESCRIPTION:小雪 (しょうせつ\, Shōsetsu) — 22:16 JST · Try roast
+ ed stem tea. Free CC0 2027 Japan Calendar: https://www.prefecturestea.com/
+ printable-2027-japan-calendar
+CATEGORIES:24 Sekki (Winter)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-46-2027-11-23-kinr-kansha-no-hi@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:JP Holiday: Labor Thanksgiving Day (勤労感謝の日)
+DESCRIPTION:勤労感謝の日 (きんろうかんしゃのひ\, Kinrō Kan
+ sha no Hi) — Final national holiday of 2027\; harvest gratitude. Free CC
+ 0 2027 Japan Calendar: https://www.prefecturestea.com/printable-2027-japan
+ -calendar
+CATEGORIES:National Holiday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-47-2027-12-07-taisetsu@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:24 Sekki: Taisetsu (Major Snow) (大雪)
+DESCRIPTION:大雪 (たいせつ\, Taisetsu) — 17:38 JST · Choose a tea 
+ for a winter gift. Free CC0 2027 Japan Calendar: https://www.prefectureste
+ a.com/printable-2027-japan-calendar
+CATEGORIES:24 Sekki (Winter)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-2027-48-2027-12-22-t-ji@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:24 Sekki: Tōji (Winter Solstice) (冬至)
+DESCRIPTION:冬至 (とうじ\, Tōji) — 11:42 JST · Pair citrus with ro
+ asted tea. Free CC0 2027 Japan Calendar: https://www.prefecturestea.com/pr
+ intable-2027-japan-calendar
+CATEGORIES:24 Sekki (Winter)
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

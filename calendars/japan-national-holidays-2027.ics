@@ -1,0 +1,213 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Prefectures//Japan National Holidays 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Japan National Holidays 2027 (Reiwa 9)
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:jp-holiday-2027-01-01@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day (元日 / Ganjitsu)
+DESCRIPTION:Official Japan National Holiday (国民の祝日\, Reiwa 9 / 20
+ 27). Check New Year opening hours before visiting. Reference: https://www.
+ prefecturestea.com/japanese-era-year-converter
+URL:https://www.prefecturestea.com/japanese-era-year-converter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-holiday-2027-01-11@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Coming of Age Day (成人の日 / Seijin no Hi)
+DESCRIPTION:Official Japan National Holiday (国民の祝日\, Reiwa 9 / 20
+ 27). January 9–11 includes the weekend. Reference: https://www.prefectur
+ estea.com/japanese-era-year-converter
+URL:https://www.prefecturestea.com/japanese-era-year-converter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-holiday-2027-02-11@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:National Foundation Day (建国記念の日 / Kenkoku Kinen no Hi)
+DESCRIPTION:Official Japan National Holiday (国民の祝日\, Reiwa 9 / 20
+ 27). Check holiday hours at tea shops. Reference: https://www.prefecturest
+ ea.com/japanese-era-year-converter
+URL:https://www.prefecturestea.com/japanese-era-year-converter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-holiday-2027-02-23@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Emperor’s Birthday (天皇誕生日 / Tennō Tanjōbi)
+DESCRIPTION:Official Japan National Holiday (国民の祝日\, Reiwa 9 / 20
+ 27). Check tea room reservations. Reference: https://www.prefecturestea.co
+ m/japanese-era-year-converter
+URL:https://www.prefecturestea.com/japanese-era-year-converter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-holiday-2027-03-21@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Vernal Equinox Day (春分の日 / Shunbun no Hi)
+DESCRIPTION:Official Japan National Holiday (国民の祝日\, Reiwa 9 / 20
+ 27). The equinox falls on Sunday. Reference: https://www.prefecturestea.co
+ m/japanese-era-year-converter
+URL:https://www.prefecturestea.com/japanese-era-year-converter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-holiday-2027-03-22@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Vernal Equinox Substitute Holiday (振替休日 / Furikae Kyūjitsu
+ )
+DESCRIPTION:Official Cabinet Office substitute holiday (振替休日). Subs
+ titute for Sunday\, March 21. Reference: https://www.prefecturestea.com/ja
+ panese-era-year-converter
+URL:https://www.prefecturestea.com/japanese-era-year-converter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-holiday-2027-04-29@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Showa Day (昭和の日 / Shōwa no Hi)
+DESCRIPTION:Official Japan National Holiday (国民の祝日\, Reiwa 9 / 20
+ 27). April 30 is a regular weekday. Reference: https://www.prefecturestea.
+ com/japanese-era-year-converter
+URL:https://www.prefecturestea.com/japanese-era-year-converter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-holiday-2027-05-03@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Constitution Memorial Day (憲法記念日 / Kenpō Kinenbi)
+DESCRIPTION:Official Japan National Holiday (国民の祝日\, Reiwa 9 / 20
+ 27). Start of three consecutive holidays. Reference: https://www.prefectur
+ estea.com/japanese-era-year-converter
+URL:https://www.prefecturestea.com/japanese-era-year-converter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-holiday-2027-05-04@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Greenery Day (みどりの日 / Midori no Hi)
+DESCRIPTION:Official Japan National Holiday (国民の祝日\, Reiwa 9 / 20
+ 27). Ask about local shincha availability. Reference: https://www.prefectu
+ restea.com/japanese-era-year-converter
+URL:https://www.prefecturestea.com/japanese-era-year-converter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-holiday-2027-05-05@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Children’s Day (こどもの日 / Kodomo no Hi)
+DESCRIPTION:Official Japan National Holiday (国民の祝日\, Reiwa 9 / 20
+ 27). Last of three consecutive holidays. Reference: https://www.prefecture
+ stea.com/japanese-era-year-converter
+URL:https://www.prefecturestea.com/japanese-era-year-converter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-holiday-2027-07-19@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:Marine Day (海の日 / Umi no Hi)
+DESCRIPTION:Official Japan National Holiday (国民の祝日\, Reiwa 9 / 20
+ 27). July 17–19 includes the weekend. Reference: https://www.prefectures
+ tea.com/japanese-era-year-converter
+URL:https://www.prefecturestea.com/japanese-era-year-converter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-holiday-2027-08-11@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:Mountain Day (山の日 / Yama no Hi)
+DESCRIPTION:Official Japan National Holiday (国民の祝日\, Reiwa 9 / 20
+ 27). Check transport to mountain tea gardens. Reference: https://www.prefe
+ cturestea.com/japanese-era-year-converter
+URL:https://www.prefecturestea.com/japanese-era-year-converter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-holiday-2027-09-20@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:Respect for the Aged Day (敬老の日 / Keirō no Hi)
+DESCRIPTION:Official Japan National Holiday (国民の祝日\, Reiwa 9 / 20
+ 27). September 21 and 22 are regular weekdays. Reference: https://www.pref
+ ecturestea.com/japanese-era-year-converter
+URL:https://www.prefecturestea.com/japanese-era-year-converter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-holiday-2027-09-23@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:Autumnal Equinox Day (秋分の日 / Shūbun no Hi)
+DESCRIPTION:Official Japan National Holiday (国民の祝日\, Reiwa 9 / 20
+ 27). No intervening citizen’s holiday this year. Reference: https://www.
+ prefecturestea.com/japanese-era-year-converter
+URL:https://www.prefecturestea.com/japanese-era-year-converter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-holiday-2027-10-11@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Sports Day (スポーツの日 / Supōtsu no Hi)
+DESCRIPTION:Official Japan National Holiday (国民の祝日\, Reiwa 9 / 20
+ 27). October 9–11 includes the weekend. Reference: https://www.prefectur
+ estea.com/japanese-era-year-converter
+URL:https://www.prefecturestea.com/japanese-era-year-converter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-holiday-2027-11-03@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:Culture Day (文化の日 / Bunka no Hi)
+DESCRIPTION:Official Japan National Holiday (国民の祝日\, Reiwa 9 / 20
+ 27). Check local tea ceremony schedules. Reference: https://www.prefecture
+ stea.com/japanese-era-year-converter
+URL:https://www.prefecturestea.com/japanese-era-year-converter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-holiday-2027-11-23@prefecturestea.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:Labor Thanksgiving Day (勤労感謝の日 / Kinrō Kansha no Hi)
+DESCRIPTION:Official Japan National Holiday (国民の祝日\, Reiwa 9 / 20
+ 27). Check local foliage reports before travelling. Reference: https://www
+ .prefecturestea.com/japanese-era-year-converter
+URL:https://www.prefecturestea.com/japanese-era-year-converter
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
