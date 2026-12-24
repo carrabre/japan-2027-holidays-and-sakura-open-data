@@ -7,6 +7,15 @@ Verified **2027 (Reiwa 9 / 令和9年)** Japan reference datasets, RFC 5545 `.ic
 - **2027 Japan Sakura Forecast & Shincha Tea Travel Planner:** https://www.prefecturestea.com/japan-sakura-tea-travel-2027
 - **Prefectures Open Data Hub:** https://www.prefecturestea.com/data
 
+### Companion 2027 Japan Interactive Tools & Hosted MCP Endpoints
+- **2027 Japan Trip Dates & Best-Time Finder:** https://www.prefecturestea.com/japan-trip-dates
+- **2027 Japan Hotel Tax Calculator (27 cities):** https://www.prefecturestea.com/japan-hotel-tax-calculator-2027
+- **Japan 1% Food Tax Guide (2027):** https://www.prefecturestea.com/japan-food-tax-1-percent-2027
+- **Bring Medicine to Japan Checker:** https://www.prefecturestea.com/bring-medicine-to-japan
+- **Bring Back From Japan Customs Checker:** https://www.prefecturestea.com/bring-back-from-japan
+- **2027 Japanese Lucky Calendar (30 languages + PDF):** https://www.prefecturestea.com/japanese-lucky-calendar-2027
+- **All Japan Travel Tools & Hosted MCP Endpoints (`/mcp/japan-trip`, `/mcp/japan-trip-check`):** https://www.prefecturestea.com/japan-travel-tools · https://www.prefecturestea.com/agents
+
 ## Included Files
 
 | Path | Description |
